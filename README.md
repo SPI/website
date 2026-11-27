@@ -57,8 +57,8 @@ Please see the [information on making contributions](CONTRIBUTING.md).
 License
 -------
 
-The SPI web site uses the [Attribution-ShareAlike 3.0 Unported (CC BY-SA
-3.0)](https://creativecommons.org/licenses/by-sa/3.0/) license.  See
+The SPI web site uses the [Attribution-ShareAlike 4.0 International (CC BY-SA
+4.0)](https://creativecommons.org/licenses/by-sa/4.0/) license.  See
 [LICENSE](LICENSE) for the complete license.
 
 The Cantarell font uses the [SIL Open Font License](cantarell.LICENSE).
