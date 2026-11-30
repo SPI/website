@@ -3,6 +3,8 @@
 
 # Treasurer's report 2026-06-01 - 2026-07-01
 
+This is a *draft*.
+
 ## Software in Public Interest Inc
 
 ### This month changes 2026-06-01 - 2026-07-01
@@ -27,7 +29,7 @@
   50000.00 USD  137342.01 USD  -87342.01 USD    Wise
   50000.00 USD  130454.06 USD  -80454.06 USD      Business
              0    6887.95 USD   -6887.95 USD      Personal
-  99639.81 USD       0.99 USD   99638.82 USD  Expenses
+  99698.44 USD       0.99 USD   99697.45 USD  Expenses
    3745.50 USD              0    3745.50 USD    Accounting
    2274.34 USD              0    2274.34 USD    Admin
    1232.55 USD       0.99 USD    1231.56 USD    Bank-Fees
@@ -35,8 +37,9 @@
     906.99 USD              0     906.99 USD      Dining
     945.53 USD              0     945.53 USD      Materials
      24.84 USD              0      24.84 USD      Services
-   9842.13 USD              0    9842.13 USD    IT
+   9900.76 USD              0    9900.76 USD    IT
     608.69 USD              0     608.69 USD      Domains
+     58.63 USD              0      58.63 USD      Hardware
    2280.77 USD              0    2280.77 USD      Hosting
    6952.67 USD              0    6952.67 USD      Services
    1150.75 USD              0    1150.75 USD    Insurance
@@ -52,9 +55,9 @@
   12201.21 USD  261000.37 USD -248799.16 USD    Donations
              0    4085.91 USD   -4085.91 USD    Interest
    3942.26 USD              0    3942.26 USD    Unrealized-Loss
- 189031.95 USD  144187.21 USD   44844.74 USD  Liabilities:Payable
+ 189031.95 USD  144245.84 USD   44786.11 USD  Liabilities:Payable
 --------------------------------------------
- 899325.04 USD  899325.04 USD              0
+ 899383.67 USD  899383.67 USD              0
 </pre>
 
 ### Year to date, ending 2026-07-01
@@ -84,7 +87,7 @@
              0 2659486.38 USD -2659486.38 USD  Equity:Net-Assets
              0 2066156.69 USD -2066156.69 USD    Restricted
              0  593329.69 USD -593329.69 USD    Unrestricted
- 586235.02 USD      12.71 USD  586222.31 USD  Expenses
+ 586357.32 USD      12.71 USD  586344.61 USD  Expenses
   16568.03 USD              0   16568.03 USD    Accounting
   12414.28 USD              0   12414.28 USD    Admin
    9543.53 USD      12.71 USD    9530.82 USD    Bank-Fees
@@ -95,9 +98,9 @@
     308.38 USD              0     308.38 USD      Services
    6657.89 USD              0    6657.89 USD      Venue
   24235.60 USD              0   24235.60 USD    Grants
-  64960.23 USD              0   64960.23 USD    IT
+  65082.53 USD              0   65082.53 USD    IT
    1606.82 USD              0    1606.82 USD      Domains
-     57.70 USD              0      57.70 USD      Hardware
+    180.00 USD              0     180.00 USD      Hardware
   21103.84 USD              0   21103.84 USD      Hosting
   42191.87 USD              0   42191.87 USD      Services
    1150.75 USD              0    1150.75 USD    Insurance
@@ -117,11 +120,11 @@
              0     300.00 USD    -300.00 USD    Sponsorship
              0   47173.14 USD  -47173.14 USD    Unrealized-Gain
   20844.04 USD              0   20844.04 USD    Unrealized-Loss
- 992235.81 USD 1213767.90 USD -221532.09 USD  Liabilities
+ 992235.81 USD 1213890.20 USD -221654.39 USD  Liabilities
              0    1000.00 USD   -1000.00 USD    Loans-and-Exchanges
- 992235.81 USD 1212767.90 USD -220532.09 USD    Payable
+ 992235.81 USD 1212890.20 USD -220654.39 USD    Payable
 --------------------------------------------
-7356317.78 USD 7356317.78 USD              0
+7356440.08 USD 7356440.08 USD              0
 </pre>
 
 ## Per project summaries
@@ -169,12 +172,14 @@ shown as a positive amount.
 <pre>
          debit         credit          total
 --------------------------------------------
-   1096.29 USD              0   -1096.29 USD  Expenses
+   1154.92 USD              0   -1154.92 USD  Expenses
     158.09 USD              0    -158.09 USD    Bank-Fees
-    938.20 USD              0    -938.20 USD    IT:Hosting
+    996.83 USD              0    -996.83 USD    IT
+     58.63 USD              0     -58.63 USD      Hardware
+    938.20 USD              0    -938.20 USD      Hosting
     122.08 USD    2440.84 USD    2318.76 USD  Income:Donations
 --------------------------------------------
-   1218.37 USD    2440.84 USD    1222.47 USD
+   1277.00 USD    2440.84 USD    1163.84 USD
 
 </pre>
 
@@ -213,15 +218,16 @@ shown as a positive amount.
 <pre>
          debit         credit          total
 --------------------------------------------
-  55461.26 USD              0  -55461.26 USD  Expenses
-    172.51 USD              0    -172.51 USD    Bank-Fees
+  55507.28 USD              0  -55507.28 USD  Expenses
+    218.53 USD              0    -218.53 USD    Bank-Fees
      92.06 USD              0     -92.06 USD    IT:Hosting
   55196.69 USD              0  -55196.69 USD    Software-Development
-   9012.03 USD  138781.68 USD  129769.65 USD  Income
+   9012.03 USD  138868.46 USD  129856.43 USD  Income
+             0      86.78 USD      86.78 USD    Currency-Gain
    2072.96 USD              0   -2072.96 USD    Currency-Loss
    6939.07 USD  138781.68 USD  131842.61 USD    Donations
 --------------------------------------------
-  64473.29 USD  138781.68 USD   74308.39 USD
+  64519.31 USD  138868.46 USD   74349.15 USD
 
 </pre>
 
@@ -397,15 +403,15 @@ shown as a positive amount.
 <pre>
          debit         credit          total
 --------------------------------------------
-  21279.41 USD              0  -21279.41 USD  Expenses
-    222.34 USD              0    -222.34 USD    Bank-Fees
+  21233.39 USD              0  -21233.39 USD  Expenses
+    176.32 USD              0    -176.32 USD    Bank-Fees
   21057.07 USD              0  -21057.07 USD    Software-Development
-   6969.15 USD   93317.46 USD   86348.31 USD  Income
-             0     518.88 USD     518.88 USD    Currency-Gain
+   6969.15 USD   93230.68 USD   86261.53 USD  Income
+             0     432.10 USD     432.10 USD    Currency-Gain
    2329.22 USD              0   -2329.22 USD    Currency-Loss
    4639.93 USD   92798.58 USD   88158.65 USD    Donations
 --------------------------------------------
-  28248.56 USD   93317.46 USD   65068.90 USD
+  28202.54 USD   93230.68 USD   65028.14 USD
 
 </pre>
 
@@ -529,13 +535,13 @@ shown as a positive amount.
          debit         credit          total
 --------------------------------------------
              0  468124.05 USD  468124.05 USD  Equity:Net-Assets:Restricted
-  16291.65 USD              0  -16291.65 USD  Expenses
+  16413.95 USD              0  -16413.95 USD  Expenses
    1195.28 USD              0   -1195.28 USD    Bank-Fees
    1601.52 USD              0   -1601.52 USD    Conferences
     789.47 USD              0    -789.47 USD      Dining
     812.05 USD              0    -812.05 USD      Materials
-   7795.60 USD              0   -7795.60 USD    IT
-     57.70 USD              0     -57.70 USD      Hardware
+   7917.90 USD              0   -7917.90 USD    IT
+    180.00 USD              0    -180.00 USD      Hardware
    7737.90 USD              0   -7737.90 USD      Hosting
    5699.25 USD              0   -5699.25 USD    Travel
    2620.12 USD              0   -2620.12 USD      Accommodation
@@ -545,7 +551,7 @@ shown as a positive amount.
     102.71 USD              0    -102.71 USD    Currency-Loss
     997.47 USD   19945.22 USD   18947.75 USD    Donations
 --------------------------------------------
-  17391.83 USD  488080.55 USD  470688.72 USD
+  17514.13 USD  488080.55 USD  470566.42 USD
 
 </pre>
 
@@ -621,17 +627,17 @@ shown as a positive amount.
          debit         credit          total
 --------------------------------------------
              0  233070.17 USD  233070.17 USD  Equity:Net-Assets:Restricted
- 233833.46 USD              0 -233833.46 USD  Expenses
-   2163.13 USD              0   -2163.13 USD    Bank-Fees
+ 233968.22 USD              0 -233968.22 USD  Expenses
+   2297.89 USD              0   -2297.89 USD    Bank-Fees
     403.36 USD              0    -403.36 USD    IT:Hosting
  230197.72 USD              0 -230197.72 USD    Software-Development
    1069.25 USD              0   -1069.25 USD    Travel:Transportation
-  18018.00 USD  265898.83 USD  247880.83 USD  Income
-             0       0.38 USD       0.38 USD    Currency-Gain
-   4723.08 USD              0   -4723.08 USD    Currency-Loss
+  18485.50 USD  266072.10 USD  247586.60 USD  Income
+             0     173.65 USD     173.65 USD    Currency-Gain
+   5190.58 USD              0   -5190.58 USD    Currency-Loss
   13294.92 USD  265898.45 USD  252603.53 USD    Donations
 --------------------------------------------
- 251851.46 USD  498969.00 USD  247117.54 USD
+ 252453.72 USD  499142.27 USD  246688.55 USD
 
 </pre>
 
@@ -1034,18 +1040,18 @@ shown as a positive amount.
          debit         credit          total
 --------------------------------------------
              0  202638.16 USD  202638.16 USD  Equity:Net-Assets:Restricted
- 167436.99 USD              0 -167436.99 USD  Expenses
-    828.79 USD              0    -828.79 USD    Bank-Fees
+ 167302.23 USD              0 -167302.23 USD  Expenses
+    694.03 USD              0    -694.03 USD    Bank-Fees
  165989.19 USD              0 -165989.19 USD    Software-Development
     619.01 USD              0    -619.01 USD    Travel
     525.18 USD              0    -525.18 USD      Accommodation
      93.83 USD              0     -93.83 USD      Transportation
-  20340.90 USD  240410.41 USD  220069.51 USD  Income
-             0    1254.25 USD    1254.25 USD    Currency-Gain
-   8383.10 USD              0   -8383.10 USD    Currency-Loss
+  19873.40 USD  240237.14 USD  220363.74 USD  Income
+             0    1080.98 USD    1080.98 USD    Currency-Gain
+   7915.60 USD              0   -7915.60 USD    Currency-Loss
   11957.80 USD  239156.16 USD  227198.36 USD    Donations
 --------------------------------------------
- 187777.89 USD  443048.57 USD  255270.68 USD
+ 187175.63 USD  442875.30 USD  255699.67 USD
 
 </pre>
 
