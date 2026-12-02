@@ -12,7 +12,7 @@ This is a *draft*.
 <pre>
          debit         credit          total
 --------------------------------------------
- 693179.28 USD  630882.94 USD   62296.34 USD  Assets
+ 715257.10 USD  631580.76 USD   83676.34 USD  Assets
      47.02 USD              0      47.02 USD    Ameriprise Cash Mgmt Acct
     207.00 USD    2876.85 USD   -2669.85 USD    Bank of America Business Advantage Checking
    5810.00 USD              0    5810.00 USD    Chase Performance Business Checking
@@ -24,7 +24,7 @@ This is a *draft*.
    3081.35 USD    3130.14 USD     -48.79 USD    PaypalDebian
   14794.30 USD   15397.38 USD    -603.08 USD    PaypalSPI
     175.48 USD     648.38 USD    -472.90 USD    Prepaid-Expenses
- 191380.36 USD  187403.16 USD    3977.20 USD    Receivable
+ 213458.18 USD  188100.98 USD   25357.20 USD    Receivable
   30237.54 USD   30237.54 USD              0    Transfers
  265000.00 USD  123275.28 USD  141724.72 USD    Wise
  250000.00 USD  113375.82 USD  136624.18 USD      Business
@@ -48,18 +48,18 @@ This is a *draft*.
    2301.56 USD              0    2301.56 USD      Accommodation
     959.48 USD              0     959.48 USD      Dining
   19153.04 USD              0   19153.04 USD      Transportation
-   7515.66 USD  106730.83 USD  -99215.17 USD  Income
+   7515.66 USD  128110.83 USD -120595.17 USD  Income
     147.50 USD    3150.00 USD   -3002.50 USD    Conferences:Registrations
              0      68.37 USD     -68.37 USD    Currency-Gain
    1381.83 USD              0    1381.83 USD    Currency-Loss
-   4191.81 USD   99514.89 USD  -95323.08 USD    Donations
+   4191.81 USD  120894.89 USD -116703.08 USD    Donations
              0    3997.57 USD   -3997.57 USD    Interest
    1794.52 USD              0    1794.52 USD    Unrealized-Loss
  374836.74 USD  391201.38 USD  -16364.64 USD  Liabilities
              0   79000.00 USD  -79000.00 USD    Loans-and-Exchanges
  374836.74 USD  312201.38 USD   62635.36 USD    Payable
 --------------------------------------------
-1128838.08 USD 1128838.08 USD              0
+1150915.90 USD 1150915.90 USD              0
 </pre>
 
 ### Year to date, ending 2026-10-01
@@ -67,7 +67,7 @@ This is a *draft*.
 <pre>
          debit         credit          total
 --------------------------------------------
-7094647.47 USD 4148167.46 USD 2946480.01 USD  Assets
+7116725.29 USD 4148865.28 USD 2967860.01 USD  Assets
              0  242955.40 USD -242955.40 USD    Accumulated-Depreciation
   16330.53 USD      75.00 USD   16255.53 USD    Ameriprise Cash Mgmt Acct
  161838.77 USD   23410.00 USD  138428.77 USD    Bank of America Business Advantage Checking
@@ -81,7 +81,7 @@ This is a *draft*.
   35585.98 USD   32944.51 USD    2641.47 USD    PaypalDebian
  106814.73 USD   97796.00 USD    9018.73 USD    PaypalSPI
   12368.49 USD    6070.23 USD    6298.26 USD    Prepaid-Expenses
-1179570.39 USD 1114048.83 USD   65521.56 USD    Receivable
+1201648.21 USD 1114746.65 USD   86901.56 USD    Receivable
  420521.77 USD  420521.77 USD              0    Transfers
 1047989.58 USD  862893.77 USD  185095.81 USD    Wise
 1008763.36 USD  830260.05 USD  178503.31 USD      Business
@@ -114,11 +114,11 @@ This is a *draft*.
   68725.22 USD              0   68725.22 USD      Accommodation
    1530.68 USD              0    1530.68 USD      Dining
   69181.82 USD              0   69181.82 USD      Transportation
-  90898.33 USD 1059140.80 USD -968242.47 USD  Income
+  90898.33 USD 1080520.80 USD -989622.47 USD  Income
     805.83 USD   11043.60 USD  -10237.77 USD    Conferences:Registrations
              0    4263.67 USD   -4263.67 USD    Currency-Gain
   24253.86 USD              0   24253.86 USD    Currency-Loss
-  43200.08 USD  950879.55 USD -907679.47 USD    Donations
+  43200.08 USD  972259.55 USD -929059.47 USD    Donations
              0   37247.16 USD  -37247.16 USD    Interest
              0     300.00 USD    -300.00 USD    Sponsorship
              0   55406.82 USD  -55406.82 USD    Unrealized-Gain
@@ -127,7 +127,7 @@ This is a *draft*.
    1000.00 USD   80000.00 USD  -79000.00 USD    Loans-and-Exchanges
 1885366.97 USD 1977827.54 USD  -92460.57 USD    Payable
 --------------------------------------------
-9924678.96 USD 9924678.96 USD              0
+9946756.78 USD 9946756.78 USD              0
 </pre>
 
 ## Per project summaries
@@ -467,12 +467,12 @@ shown as a positive amount.
     617.95 USD              0    -617.95 USD    Legal
      95.75 USD              0     -95.75 USD    Office:Postal
     915.33 USD              0    -915.33 USD    Travel:Transportation
-   1814.88 USD   20430.26 USD   18615.38 USD  Income
-     20.36 USD   16432.69 USD   16412.33 USD    Donations
+   1814.88 USD   41810.26 USD   39995.38 USD  Income
+     20.36 USD   37812.69 USD   37792.33 USD    Donations
              0    3997.57 USD    3997.57 USD    Interest
    1794.52 USD              0   -1794.52 USD    Unrealized-Loss
 --------------------------------------------
-  11280.17 USD   20449.43 USD    9169.26 USD
+  11280.17 USD   41829.43 USD   30549.26 USD
 
 </pre>
 
@@ -1125,15 +1125,15 @@ shown as a positive amount.
    1594.34 USD              0   -1594.34 USD    Travel
     298.44 USD              0    -298.44 USD      Accommodation
    1295.90 USD              0   -1295.90 USD      Transportation
-  22955.98 USD  181285.77 USD  158329.79 USD  Income
+  22955.98 USD  202665.77 USD  179709.79 USD  Income
              0     317.09 USD     317.09 USD    Currency-Gain
     283.53 USD              0    -283.53 USD    Currency-Loss
-     33.89 USD   88314.70 USD   88280.81 USD    Donations
+     33.89 USD  109694.70 USD  109660.81 USD    Donations
              0   37247.16 USD   37247.16 USD    Interest
              0   55406.82 USD   55406.82 USD    Unrealized-Gain
   22638.56 USD              0  -22638.56 USD    Unrealized-Loss
 --------------------------------------------
- 136198.00 USD  774653.95 USD  638455.95 USD
+ 136198.00 USD  796033.95 USD  659835.95 USD
 
 </pre>
 
